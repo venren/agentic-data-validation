@@ -1,0 +1,6 @@
+polars
+pyarrow  # Required for polars CSV reading and data operations
+ipykernel
+kaggle
+snowflake-connector-python
+pandas  # Required for Snowflake data loading

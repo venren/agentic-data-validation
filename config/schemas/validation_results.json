@@ -1,0 +1,51 @@
+{
+    "table_name": "VALIDATION_RESULTS",
+    "columns": [
+        {
+            "name": "VALIDATION_ID",
+            "type": "STRING",
+            "nullable": false
+        },
+        {
+            "name": "VALIDATION_NAME",
+            "type": "STRING",
+            "nullable": false
+        },
+        {
+            "name": "VALIDATION_QUERY",
+            "type": "STRING",
+            "nullable": false
+        },
+        {
+            "name": "NATURAL_LANGUAGE_QUERY",
+            "type": "STRING",
+            "nullable": false
+        },
+        {
+            "name": "STATUS",
+            "type": "STRING",
+            "nullable": false
+        },
+        {
+            "name": "RESULT_COUNT",
+            "type": "INTEGER",
+            "nullable": true
+        },
+        {
+            "name": "ERROR_MESSAGE",
+            "type": "STRING",
+            "nullable": true
+        },
+        {
+            "name": "EXECUTION_TIME",
+            "type": "FLOAT",
+            "nullable": false
+        },
+        {
+            "name": "CREATED_AT",
+            "type": "TIMESTAMP_NTZ",
+            "nullable": false
+        }
+    ],
+    "primary_key": ["VALIDATION_ID"]
+}

@@ -1,0 +1,56 @@
+{
+    "table_name": "SYMBOLS",
+    "columns": [
+        {
+            "name": "SYMBOL",
+            "type": "STRING",
+            "nullable": false
+        },
+        {
+            "name": "SECURITY_NAME",
+            "type": "STRING",
+            "nullable": true
+        },
+        {
+            "name": "LISTING_EXCHANGE",
+            "type": "STRING",
+            "nullable": true
+        },
+        {
+            "name": "MARKET_CATEGORY",
+            "type": "STRING",
+            "nullable": true
+        },
+        {
+            "name": "ETF",
+            "type": "BOOLEAN",
+            "nullable": true
+        },
+        {
+            "name": "ROUND_LOT_SIZE",
+            "type": "INTEGER",
+            "nullable": true
+        },
+        {
+            "name": "TEST_ISSUE",
+            "type": "BOOLEAN",
+            "nullable": true
+        },
+        {
+            "name": "FINANCIAL_STATUS",
+            "type": "STRING",
+            "nullable": true
+        },
+        {
+            "name": "CQS_SYMBOL",
+            "type": "STRING",
+            "nullable": true
+        },
+        {
+            "name": "NASDAQ_SYMBOL",
+            "type": "STRING",
+            "nullable": true
+        }
+    ],
+    "primary_key": ["SYMBOL"]
+}

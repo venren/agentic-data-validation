@@ -1,0 +1,45 @@
+# Sensitive Information and Credentials
+.env
+.env.template
+config/snowflake_config.json
+**/*.key
+**/*.pem
+**/*_credentials.*
+**/*_config.json
+!config/snowflake_config.json.template
+
+# Python Environment
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Project Data
+data/stock-market-dataset.zip
+data/*.csv
+!data/sample/*.csv
+
+# Jupyter
+.ipynb_checkpoints
+**/.ipynb_checkpoints/
+
+# IDE
+.vscode/
+*.code-workspace
+
+# Logs and Temporary Files
+logs/
+*.log
+*.tmp
+*~
+
+# Cache
+.cache/
+.pytest_cache/
+
+# Distribution
+dist/
+build/
+*.egg-info/

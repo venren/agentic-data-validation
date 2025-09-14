@@ -1,0 +1,20 @@
+{
+    "validation_queries": [
+        {
+            "name": "check_null_security_names",
+            "query": "Find all symbols where security name is null"
+        },
+        {
+            "name": "check_etf_listings",
+            "query": "Count how many ETFs are listed on each exchange"
+        },
+        {
+            "name": "validate_lot_sizes",
+            "query": "Find any symbols where round lot size is less than 100"
+        },
+        {
+            "name": "duplicate_symbol_check",
+            "query": "Check for any duplicate symbols across different exchanges"
+        }
+    ]
+}
